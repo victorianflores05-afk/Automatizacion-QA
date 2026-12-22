@@ -1,0 +1,46 @@
+CONCLUSIONES Y HALLAZGOS
+========================
+
+1. RESULTADOS OBTENIDOS
+
+Se ejecutaron satisfactoriamente los cuatro casos de prueba
+automatizados mediante Karate Framework.
+
+- Casos de prueba ejecutados: 4
+- Casos de prueba exitosos: 4
+- Casos de prueba fallidos: 0
+- Porcentaje de éxito: 100 %
+- Tiempo total de ejecución: 2306 ms
+
+2. HALLAZGOS
+
+- Se registró correctamente la mascota Firulais con estado
+  available y el identificador 1797909754297.
+
+- La consulta por ID permitió recuperar correctamente
+  los datos registrados.
+
+- La actualización permitió modificar el nombre a
+  Firulais Actualizado y el estado a sold, conservando
+  el identificador original.
+
+- La búsqueda por estado sold devolvió 544 registros,
+  por lo que fue necesario filtrar los resultados por ID
+  para identificar la mascota creada.
+
+- Todas las peticiones devolvieron el código HTTP 200.
+
+3. CONCLUSIONES
+
+La automatización permitió comprobar el funcionamiento
+de los cuatro servicios solicitados.
+
+El uso de identificadores dinámicos permitió reducir
+la posibilidad de conflictos con registros existentes.
+
+La implementación de validaciones sobre los códigos HTTP
+y el contenido de las respuestas permitió comprobar
+el cumplimiento de los resultados esperados.
+
+No se identificaron errores funcionales durante la
+ejecución de los casos evaluados.

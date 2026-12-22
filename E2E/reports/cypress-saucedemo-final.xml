@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Mocha Tests" time="6.185" tests="1" failures="0">
+  <testsuite name="Root Suite" timestamp="2026-12-22T02:37:10" tests="0" file="cypress\e2e\saucedemo-compra.cy.js" time="0.000" failures="0">
+  </testsuite>
+  <testsuite name="Proceso de compra en SauceDemo" timestamp="2026-12-22T02:37:10" tests="1" time="6.175" failures="0">
+    <testcase name="Proceso de compra en SauceDemo debe realizar una compra de dos productos correctamente" time="3.978" classname="debe realizar una compra de dos productos correctamente">
+    </testcase>
+  </testsuite>
+</testsuites>

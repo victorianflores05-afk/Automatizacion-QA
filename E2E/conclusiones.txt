@@ -1,0 +1,86 @@
+1. HALLAZGOS DEL EJERCICIO CYPRESS
+----------------------------------
+
+- La autenticación en SauceDemo se completó correctamente utilizando el
+  usuario de prueba standard_user.
+
+- La automatización permitió agregar dos productos diferentes al carrito y
+  validar que el indicador del carrito mostrara una cantidad de dos.
+
+- Se verificó que ambos productos seleccionados estuvieran visibles dentro
+  del carrito antes de continuar con la compra.
+
+- El formulario de compra aceptó correctamente los datos del comprador y
+  permitió avanzar al resumen de la orden.
+
+- El flujo completo finalizó satisfactoriamente en la página de confirmación.
+
+- La validación del mensaje "Thank you for your order!" confirmó que la compra
+  fue procesada correctamente.
+
+- La ejecución final obtuvo un resultado de una prueba aprobada y cero pruebas
+  fallidas.
+
+- Se generó un reporte JUnit en formato XML y una captura de la pantalla final
+  como evidencia de la ejecución.
+
+2. JUSTIFICACIÓN DE HERRAMIENTAS Y DECISIONES TÉCNICAS
+------------------------------------------------------
+
+- Se seleccionó Cypress porque está orientado a pruebas automatizadas de
+  aplicaciones web de extremo a extremo. Su ejecución en un navegador real,
+  sus esperas y reintentos automáticos y el registro visual de cada comando
+  facilitan la construcción, observación y diagnóstico del flujo de compra.
+
+- Se utilizó JavaScript porque es el lenguaje integrado de forma natural con
+  Cypress y permite expresar las acciones y validaciones de la prueba de
+  manera directa y comprensible.
+
+- Node.js y npm se utilizaron para ejecutar Cypress y administrar las
+  dependencias del proyecto. Los archivos package.json y package-lock.json
+  permiten reproducir la instalación en otro equipo sin almacenar la carpeta
+  node_modules.
+
+- Se eligió Google Chrome para la ejecución final porque representa un entorno
+  de navegación habitual y evita depender de Electron, navegador que aparece
+  marcado como obsoleto en la versión utilizada de Cypress.
+
+- Se emplearon identificadores y atributos data-test para localizar los
+  elementos porque son más estables y menos dependientes de la presentación
+  visual que selectores basados únicamente en clases de estilo o posición.
+
+- Se generó un reporte JUnit en formato XML porque conserva un resultado
+  estructurado y verificable, compatible con herramientas de integración
+  continua y fácil de incluir como evidencia técnica de la entrega.
+
+
+3. HALLAZGOS TÉCNICOS Y LIMITACIONES
+------------------------------------
+
+- La prueba depende de la disponibilidad del sitio público SauceDemo y de una
+  conexión estable a Internet.
+
+- Un cambio futuro en los identificadores, atributos o flujo de la aplicación
+  podría requerir la actualización de los selectores y validaciones.
+
+- La carpeta node_modules no debe almacenarse en el repositorio ni en el
+  archivo comprimido, porque las dependencias pueden recuperarse mediante
+  npm install.
+
+4. CONCLUSIÓN
+-------------
+
+La solución desarrollada cumple el alcance definido para la prueba E2E del
+flujo de compra en SauceDemo: autenticación, selección de dos productos,
+revisión del carrito, registro de los datos del comprador, finalización de la
+orden y validación del mensaje de confirmación.
+
+La combinación de Cypress, JavaScript, Node.js, npm y Google Chrome se eligió
+porque proporciona un entorno adecuado, reproducible y fácil de verificar para
+automatizar un proceso web completo. Cypress permitió controlar las acciones y
+validaciones del usuario; Node.js y npm facilitaron la gestión del proyecto; y
+Chrome permitió ejecutar la prueba en un navegador de uso común. Finalmente,
+el reporte JUnit XML y la captura automática aportan evidencia técnica y visual
+de una ejecución con una prueba aprobada y cero pruebas fallidas.
+
+

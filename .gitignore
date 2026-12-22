@@ -1,0 +1,18 @@
+# Dependencias de Cypress
+node_modules/
+
+# Archivos generados por Karate
+target/
+tools/
+
+# Configuracion de editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
